@@ -1,0 +1,8 @@
+Client.exe: client.o Socket.o
+	g++ client.o Socket.o -o Client.exe
+
+client.o: client.cpp
+	g++ -c client.cpp -o client.o
+
+Socket.o: Socket.cpp
+	g++ -c Socket.cpp -o Socket.o
