@@ -1,4 +1,4 @@
-This repository holds a working HTTP webserver, written for CS 435 Computer Networks at Butler University.
+This repository holds a working HTTP webserver, written for CS 435 Computer Networks at Butler University. This server is somewhat static in that it is currently coded to run on Butler Universities 'thomas' computer.
 
 # Usage
 Compilation using make will compile everything needed to run the web server daemon.
